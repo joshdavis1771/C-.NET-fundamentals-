@@ -91,10 +91,10 @@ while (true)
       break;
 
     case "4":
-      List<Meal> avaliable = LunchOptions.GetAvailable(meals);
-      if (available.Count == 0 )
+      List<Meal> available = LunchOptions.GetAvailable(meals);
+      if (available.Count == 0)
       {
-        Console.WriteLine("No meals available,");
+        Console.WriteLine("No meals available.");
         break;
       }
       int randomIndex = Random.Shared.Next(available.Count);
