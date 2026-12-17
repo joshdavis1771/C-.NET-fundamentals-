@@ -92,7 +92,7 @@ while (true)
 
     case "4":
       List<Meal> available = LunchOptions.GetAvailable(meals);
-      if (available.Count == 0)
+      if (available.Count == 0 )
       {
         Console.WriteLine("No meals available.");
         break;

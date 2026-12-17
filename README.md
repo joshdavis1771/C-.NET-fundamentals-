@@ -28,12 +28,12 @@ You should see `Hello, World!`. Keep running commands from `dotnet-fundamentals`
 
 ### Progress checklist
 
-- [ ] Sprint 1. Make an interactive greeting. [Run C#](#sprint-1-run-c)
-- [ ] Sprint 2. Sort lunch ideas by prep time. [Make decisions](#sprint-2-make-decisions)
-- [ ] Sprint 3. Model meals and list what's available. [Work with classes and lists](#sprint-3-work-with-classes-and-lists)
-- [ ] Sprint 4. Test how the app filters meals. [Write and test methods](#sprint-4-write-and-test-methods)
-- [ ] Sprint 5. Keep your lunch ideas after restarting. [Save and load JSON](#sprint-5-save-and-load-json)
-- [ ] Sprint 6. Put the pieces together. [Build the lunch picker](#sprint-6-build-the-lunch-picker)
+- [x] Sprint 1. Make an interactive greeting. [Run C#](#sprint-1-run-c)
+- [x] Sprint 2. Sort lunch ideas by prep time. [Make decisions](#sprint-2-make-decisions)
+- [x] Sprint 3. Model meals and list what's available. [Work with classes and lists](#sprint-3-work-with-classes-and-lists)
+- [x] Sprint 4. Test how the app filters meals. [Write and test methods](#sprint-4-write-and-test-methods)
+- [x] Sprint 5. Keep your lunch ideas after restarting. [Save and load JSON](#sprint-5-save-and-load-json)
+- [x] Sprint 6. Put the pieces together. [Build the lunch picker](#sprint-6-build-the-lunch-picker)
 
 ## Sprint 1. Run C#
 
@@ -49,7 +49,7 @@ Console.WriteLine($"Kia ora, {name}!");
 
 **Challenge.** Ask what the user likes to eat for lunch and print the greeting and meal in one line. Save and run it again. Use `git status --short -- LunchPicker/Program.cs` to see how Git reports your practice file.
 
-**Check.** Enter ` Mia ` and `Tomato soup`. The final line should be `Kia ora, Mia! Tomato soup is on your lunch list.`
+**Check.** Enter `Mia` and `Tomato soup`. The final line should be `Kia ora, Mia! Tomato soup is on your lunch list.`
 
 **Stretch.** Use `friend` when the user enters a blank name. **Reflect.** What does `Trim()` do, and when is the fallback from `??` used?
 
@@ -73,15 +73,15 @@ else
 
 **Challenge.** Label a meal `Quick lunch` if it takes up to 15 minutes, `Standard lunch` if it takes 16 to 30 minutes, or `Slow lunch` if it takes longer. Treat zero as a ready-to-eat meal. Reject negative minutes.
 
-| Input | Expected final line |
-| --- | --- |
-| `0` | `Quick lunch` |
-| `15` | `Quick lunch` |
-| `16` | `Standard lunch` |
-| `30` | `Standard lunch` |
-| `31` | `Slow lunch` |
-| `-3` | `Minutes must be zero or more.` |
-| `ten` | `Enter a whole number.` |
+| Input | Expected final line             |
+| ----- | ------------------------------- |
+| `0`   | `Quick lunch`                   |
+| `15`  | `Quick lunch`                   |
+| `16`  | `Standard lunch`                |
+| `30`  | `Standard lunch`                |
+| `31`  | `Slow lunch`                    |
+| `-3`  | `Minutes must be zero or more.` |
+| `ten` | `Enter a whole number.`         |
 
 **Stretch.** Use a `while` loop to ask again after invalid input. Exit when `Console.ReadLine()` returns `null`. **Reflect.** Which inputs test exactly where one category changes to another?
 
@@ -222,13 +222,13 @@ Run `dotnet run --project LunchPicker`. It writes `sample-meals.json` to the wor
 
 **Challenge.** Replace the experiment in `LunchPicker/Program.cs` with the menu below. Store your data in `meals.json` and save after a successful add or availability change. If loading throws `JsonException`, report the filename and exit before the menu runs. If terminal input ends, exit the app.
 
-| Choice | Behaviour |
-| --- | --- |
-| `1` | List numbered meals, their availability, and how many are available. |
-| `2` | Ask for a meal name. Trim it, reject a blank name, and save the meal as available. |
-| `3` | Show the list and ask for a number. Use `TryParse` and accept only numbers from 1 through `meals.Count`. Subtract 1 to get the index, flip the meal's availability, and save. |
-| `4` | Pick an available meal at random and print its name. If there are none, show `No meals available.` |
-| `5` | Quit. |
+| Choice | Behaviour                                                                                                                                                                     |
+| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `1`    | List numbered meals, their availability, and how many are available.                                                                                                          |
+| `2`    | Ask for a meal name. Trim it, reject a blank name, and save the meal as available.                                                                                            |
+| `3`    | Show the list and ask for a number. Use `TryParse` and accept only numbers from 1 through `meals.Count`. Subtract 1 to get the index, flip the meal's availability, and save. |
+| `4`    | Pick an available meal at random and print its name. If there are none, show `No meals available.`                                                                            |
+| `5`    | Quit.                                                                                                                                                                         |
 
 **Check your work**
 
