@@ -1,0 +1,14 @@
+/Users/josh/Desktop/C#/Fundamentals/bin/Debug/net10.0/Fundamentals
+/Users/josh/Desktop/C#/Fundamentals/bin/Debug/net10.0/Fundamentals.deps.json
+/Users/josh/Desktop/C#/Fundamentals/bin/Debug/net10.0/Fundamentals.runtimeconfig.json
+/Users/josh/Desktop/C#/Fundamentals/bin/Debug/net10.0/Fundamentals.dll
+/Users/josh/Desktop/C#/Fundamentals/bin/Debug/net10.0/Fundamentals.pdb
+/Users/josh/Desktop/C#/Fundamentals/obj/Debug/net10.0/Fundamentals.GeneratedMSBuildEditorConfig.editorconfig
+/Users/josh/Desktop/C#/Fundamentals/obj/Debug/net10.0/Fundamentals.AssemblyInfoInputs.cache
+/Users/josh/Desktop/C#/Fundamentals/obj/Debug/net10.0/Fundamentals.AssemblyInfo.cs
+/Users/josh/Desktop/C#/Fundamentals/obj/Debug/net10.0/Fundamentals.csproj.CoreCompileInputs.cache
+/Users/josh/Desktop/C#/Fundamentals/obj/Debug/net10.0/Fundamentals.dll
+/Users/josh/Desktop/C#/Fundamentals/obj/Debug/net10.0/refint/Fundamentals.dll
+/Users/josh/Desktop/C#/Fundamentals/obj/Debug/net10.0/Fundamentals.pdb
+/Users/josh/Desktop/C#/Fundamentals/obj/Debug/net10.0/Fundamentals.genruntimeconfig.cache
+/Users/josh/Desktop/C#/Fundamentals/obj/Debug/net10.0/ref/Fundamentals.dll
