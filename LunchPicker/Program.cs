@@ -90,6 +90,17 @@ while (true)
       Console.WriteLine($"{chosen.Name} is now {newStatus}.");
       break;
 
+    case "4":
+      List<Meal> avaliable = LunchOptions.GetAvailable(meals);
+      if (available.Count == 0 )
+      {
+        Console.WriteLine("No meals available,");
+        break;
+      }
+      int randomIndex = Random.Shared.Next(available.Count);
+      Console.WriteLine($"Today's Lunch: {available[randomIndex].Name}");
+      break;
+
     case "5":
       return;
     default:

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LunchPicker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+52e91ded2e571a01cca3e5601657ab7fce9365ce")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2596c67595a37b306093c5bd217855deb3688e54")]
 [assembly: System.Reflection.AssemblyProductAttribute("LunchPicker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LunchPicker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
