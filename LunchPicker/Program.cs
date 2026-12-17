@@ -31,6 +31,17 @@ while (true)
 
   switch (input.Trim())
   {
+    case "1":
+      for (int index = 0; index < meals.Count; index++)
+      {
+        Meal meal = meals[index];
+        string status = meal.Available ? "available" : "unavailable";
+        Console.WriteLine($"{index + 1}. {meal.Name} ({status})");
+      }
+      int availableCount = LunchOptions.GetAvailable(meals).Count;
+      Console.WriteLine($"{availableCount} of {meals.Count} available");
+      break;
+
     case "5":
       return;
     default:
