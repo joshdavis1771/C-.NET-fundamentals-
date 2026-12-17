@@ -60,6 +60,36 @@ while (true)
       Console.WriteLine($"Added {name}.");
       break;
 
+    case "3":
+      if (meals.Count == 0)
+      {
+        Console.WriteLine("No meals yet. Add one first.");
+        break;
+      }
+      for (int index = 0; index < meals.Count; index++)
+      {
+        Meal meal = meals[index];
+        string status = meal.Available ? "available" : "unavailable";
+        Console.WriteLine($"{index + 1}. {meal.Name} ({status})");
+      }
+      Console.Write("Meal number: ");
+      string? numberInput = Console.ReadLine();
+      if (numberInput == null)
+      {
+        return;
+      }
+      if (!int.TryParse(numberInput, out int number) || number < 1 || number > meals.Count)
+      {
+        Console.WriteLine($"Enter a number from 1 to {meals.Count},");
+        break;
+      }
+      Meal chosen = meals[number - 1];
+      chosen.Available = !chosen.Available;
+      MealStorage.Save(path, meals);
+      string newStatus = chosen.Available ? "available" : "unavailable";
+      Console.WriteLine($"{chosen.Name} is now {newStatus}.");
+      break;
+
     case "5":
       return;
     default:
