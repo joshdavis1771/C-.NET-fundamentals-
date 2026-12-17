@@ -42,6 +42,24 @@ while (true)
       Console.WriteLine($"{availableCount} of {meals.Count} available");
       break;
 
+    case "2":
+      Console.Write("Meal name: ");
+      string? nameInput = Console.ReadLine();
+      if (nameInput == null)
+      {
+        return;
+      }
+      string name = nameInput.Trim();
+      if (name == "")
+      {
+        Console.WriteLine("Meal name cannot be empty.");
+        break;
+      }
+      meals.Add(new Meal { Name = name, Available = true });
+      MealStorage.Save(path, meals);
+      Console.WriteLine($"Added {name}.");
+      break;
+
     case "5":
       return;
     default:
